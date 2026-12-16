@@ -1,0 +1,40 @@
+:root { font: 16px/1.5 system-ui, sans-serif; background: #f0f5f3; color: #172d29; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+header { background: #143932; color: white; }
+nav, main { width: min(1100px, 92%); margin-inline: auto; }
+nav, .fila, .cabecera, .sesion { display: flex; flex-wrap: wrap; gap: 12px 20px; align-items: center; }
+nav { min-height: 64px; padding: 10px 0; }
+nav a { color: #e9f6f0; text-decoration: none; }
+.marca { font-size: 1.23rem; font-weight: 750; }
+.sesion { margin-left: auto; }
+.sesion button { border: 1px solid #a3c4b8; background: transparent; }
+main { padding: 22px 0 48px; }
+h1 { font-size: clamp(1.7rem, 4vw, 2.35rem); margin: 0 0 12px; letter-spacing: -.03em; }
+h2 { margin: 0 0 8px; font-size: 1.17rem; }
+.cabecera { justify-content: space-between; }
+.subtitulo { color: #47635b; font-weight: 650; margin: 0; }
+a { color: #126550; }
+section { background: white; border: 1px solid #cedfd7; border-radius: 15px; padding: 16px 21px; margin-bottom: 13px; }
+.columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.columnas p, section > p:last-child { margin-bottom: 0; }
+.fila { align-items: end; }
+.expedientes { margin-bottom: 12px; }
+.campos { display: grid; gap: 10px; }
+label { display: grid; gap: 4px; font-weight: 620; font-size: .87rem; }
+input, select, textarea, button { font: inherit; border: 1px solid #abc3b9; border-radius: 8px; padding: 8px 11px; min-width: 0; max-width: 100%; }
+button { color: white; background: #126550; border-color: #126550; font-weight: 650; cursor: pointer; }
+button:hover { filter: brightness(.9); }
+:focus-visible { outline: 3px solid #4f8e78; outline-offset: 2px; }
+.acceso { max-width: 430px; margin: 7vh auto; }
+.alerta, .exito { padding: 11px 16px; border-radius: 9px; margin: 0 0 14px; }
+.alerta { color: #8c2d22; background: #ffebe6; }
+.exito { color: #155537; background: #def4e7; }
+details { padding: 8px 0; border-bottom: 1px solid #ebf0ee; }
+summary { cursor: pointer; font-weight: 650; }
+pre, code { white-space: pre-wrap; overflow-wrap: anywhere; }
+pre { padding: 12px; background: #f3f7f5; border-radius: 7px; }
+.tabla { overflow-x: auto; margin-top: 16px; }
+table { width: 100%; text-align: left; border-collapse: collapse; }
+td, th { border-bottom: 1px solid #cedfd7; padding: .6rem; white-space: nowrap; }
+@media (max-width: 540px) { .columnas { grid-template-columns: 1fr; gap: 0; } .sesion { margin-left: 0; } }

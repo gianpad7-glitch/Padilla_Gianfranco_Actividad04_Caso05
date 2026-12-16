@@ -1,0 +1,6 @@
+{
+    "name": "padilla/portal-aprobaciones",
+    "description": "Actividad 04, caso 05: versiones del portal",
+    "type": "project",
+    "require": {"php": ">=8.1", "ext-pdo_mysql": "*", "ext-mysqli": "*"}
+}
