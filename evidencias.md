@@ -117,6 +117,6 @@ En P07, el disparador hizo fallar el registro del movimiento después de escribi
 
 ## Uso de IA
 
-Usé ChatGPT como apoyo para desarrollar el proyecto y preparar la guía. Una sugerencia fue guardar el voto y el movimiento dentro de una sola transacción. El ajuste aplicado coloca el voto antes del movimiento, y la publicación y su historial dentro de la misma transacción. 
+Usé IA como apoyo para desarrollar el proyecto. Una sugerencia fue guardar el voto y el movimiento dentro de una sola transacción. El ajuste aplicado coloca el voto antes del movimiento, y la publicación y su historial dentro de la misma transacción. 
 
 **Sugerencia comprobada en mi laptop** En P07 comprobé la sugerencia en mi laptop. Después del 500, comparé las salidas de MySQL y vi que seguían un solo voto y tres movimientos, con V1 publicada. Al quitar el disparador y repetir la aprobación, quedaron dos votos y V2 pasó a ser la publicación visible.
